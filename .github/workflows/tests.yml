@@ -64,7 +64,7 @@ jobs:
 
       - name: Publish test report
         # dorny/test-reporter v3.0.0 — pinned to SHA for supply-chain safety
-        uses: dorny/test-reporter@a43b3a5f7366b97d083190328d2c652e1a8b6aa2
+        uses: dorny/test-reporter@cfe4f467e06cc05e761e95598cef167f4cdde525
         with:
           name: Unit Test Results
           path: "test-results-*/**/TEST-*.xml"
